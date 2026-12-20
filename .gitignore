@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Python
+.venv/
+__pycache__/
+
+# Build artifacts / secrets
+*.zip
+.env
